@@ -1,0 +1,6 @@
+{
+  "name": "AI-Driven Adaptive Biometric Payment Security Platform",
+  "description": "Dynamic multi-modal biometric authentication platform (Face, Voice, Fingerprint, Iris, Liveness) with AI-powered risk scoring, automated authentication escalation, fraud protection, continuous monitoring, and security analyst intelligence.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
